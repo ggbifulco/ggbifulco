@@ -16,6 +16,7 @@ ML engineer with **3+ years** taking models from raw data to deployed services, 
 
 <a href="https://github.com/ggbifulco/VisionFlow"><img src="assets/card-visionflow.svg" alt="VisionFlow — real-time video intelligence" width="49.5%" /></a>
 <a href="https://futureintelligence.space"><img src="assets/card-fi.svg" alt="Future Intelligence — AI journal and portfolio" width="49.5%" /></a>
+<a href="https://github.com/ggbifulco/agentlens"><img src="assets/card-agentlens.svg" alt="AgentLens — regression testing and evaluation for LLM agents, v0.1.0 on PyPI" width="100%" /></a>
 
 <br /><br />
 
