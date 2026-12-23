@@ -8,7 +8,7 @@
   <a href="mailto:bifulcogiuseppegerardo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/b-email.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/b-email-light.svg" /><img src="assets/b-email-light.svg" alt="Email" height="44" /></picture></a>
 </p>
 
-ML engineer with **3+ years** taking models from raw data to deployed services, currently at **NTT DATA**. I work across computer vision, MLOps and scientific ML research — leading teams and co-authoring research with Italian universities — and I write about the AI frontier on [Future Intelligence](https://futureintelligence.space).
+ML engineer with **4+ years** taking models from raw data to deployed services, currently at **NTT DATA**. I work across computer vision, MLOps and scientific ML research — leading teams and co-authoring research with Italian universities — and I write about the AI frontier on [Future Intelligence](https://futureintelligence.space).
 
 <br />
 
